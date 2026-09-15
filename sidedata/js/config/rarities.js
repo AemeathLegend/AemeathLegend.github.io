@@ -1,3 +1,4 @@
+//all available card rarities and their corresponding id
 export const rarityIdMap = {
   1: "Common",
   2: "CommonCA",

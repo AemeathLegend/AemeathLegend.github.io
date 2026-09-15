@@ -1,3 +1,4 @@
+//all available pack images
 export const packImages = {
   "m20pack.json":
     "./sidedata/cardimages/assetssim/packs/m20pack.png",

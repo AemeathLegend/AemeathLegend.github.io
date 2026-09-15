@@ -208,6 +208,11 @@ export async function getasfile() {
   }
 }
 
+/**
+ * remove unwanted letters/ parts in a html string
+ * @param {*} value string for formatting
+ * @returns the formatted string
+ */
 function escapeHtml(value) {
   return String(value)
     .replace(/&/g, "&amp;")
@@ -217,7 +222,11 @@ function escapeHtml(value) {
     .replace(/'/g, "&#039;");
 }
 
-
+/**
+ * remove unwanted letters/ parts in a attribute string
+ * @param {*} value string for formatting
+ * @returns the formatted string
+ */
 function escapeAttribute(value) {
   return String(value)
     .replace(/&/g, "&amp;")
