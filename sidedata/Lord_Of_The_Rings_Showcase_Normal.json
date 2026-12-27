@@ -4,6 +4,7 @@
     "name": "Boromir, Warden of the Tower",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Showcase_Ring/card1ltrShowN.avif",
     "game":"MTG",
     "rarityname": "RareShowcase"
@@ -13,6 +14,7 @@
     "name": "Faramir, Field Commander",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Showcase_Ring/card2ltrShowN.avif",
     "game":"MTG",
     "rarityname": "UncommonShowcase"
@@ -22,6 +24,7 @@
     "name": "Frodo, Sauron´s Bane",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Showcase_Ring/card3ltrShowN.avif",
     "game":"MTG",
     "rarityname": "RareShowcase"
@@ -31,6 +34,7 @@
     "name": "Gandalf the White",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Showcase_Ring/card4ltrShowN.avif",
     "game":"MTG",
     "rarityname": "Mythic RareShowcase"
@@ -40,6 +44,7 @@
     "name": "Samwise the Southearted",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Showcase_Ring/card5ltrShowN.avif",
     "game":"MTG",
     "rarityname": "UncommonShowcase"
@@ -49,6 +54,7 @@
     "name": "Elrond, Lord of Rivendell",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Showcase_Ring/card6ltrShowN.avif",
     "game":"MTG",
     "rarityname": "UncommonShowcase"
@@ -58,6 +64,7 @@
     "name": "Gandalf, Friend of the Shire",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Showcase_Ring/card7ltrShowN.avif",
     "game":"MTG",
     "rarityname": "UncommonShowcase"
@@ -67,6 +74,7 @@
     "name": "Gollum, Patient Plotter",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Showcase_Ring/card8ltrShowN.avif",
     "game":"MTG",
     "rarityname": "UncommonShowcase"
@@ -76,6 +84,7 @@
     "name": "Sauron, the Necromancer",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Showcase_Ring/card9ltrShowN.avif",
     "game":"MTG",
     "rarityname": "RareShowcase"
@@ -85,6 +94,7 @@
     "name": "Witch-king of Angmar",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Showcase_Ring/card10ltrShowN.avif",
     "game":"MTG",
     "rarityname": "Mythic RareShowcase"
@@ -94,6 +104,7 @@
     "name": "Gimli, Counter of Kills",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Showcase_Ring/card11ltrShowN.avif",
     "game":"MTG",
     "rarityname": "UncommonShowcase"
@@ -103,6 +114,7 @@
     "name": "Legolas, Master Archer",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Showcase_Ring/card12ltrShowN.avif",
     "game":"MTG",
     "rarityname": "RareShowcase"
@@ -112,6 +124,7 @@
     "name": "Meriadoc Brandybuck",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Showcase_Ring/card13ltrShowN.avif",
     "game":"MTG",
     "rarityname": "UncommonShowcase"
@@ -121,6 +134,7 @@
     "name": "Peregrin Took",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Showcase_Ring/card14ltrShowN.avif",
     "game":"MTG",
     "rarityname": "UncommonShowcase"
@@ -130,6 +144,7 @@
     "name": "Aragorn, Company Leader",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Showcase_Ring/card15ltrShowN.avif",
     "game":"MTG",
     "rarityname": "RareShowcase"
@@ -139,6 +154,7 @@
     "name": "Aragorn, the Uniter",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Showcase_Ring/card16ltrShowN.avif",
     "game":"MTG",
     "rarityname": "Mythic RareShowcase"
@@ -148,6 +164,7 @@
     "name": "Elrond Master of Healing",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Showcase_Ring/card17ltrShowN.avif",
     "game":"MTG",
     "rarityname": "RareShowcase"
@@ -157,6 +174,7 @@
     "name": "Faramir, Prince of Ithilien",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Showcase_Ring/card18ltrShowN.avif",
     "game":"MTG",
     "rarityname": "RareShowcase"
@@ -166,6 +184,7 @@
     "name": "Frodo Baggins",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Showcase_Ring/card19ltrShowN.avif",
     "game":"MTG",
     "rarityname": "UncommonShowcase"
@@ -175,6 +194,7 @@
     "name": "Galadriel of Lothlorien",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Showcase_Ring/card20ltrShowN.avif",
     "game":"MTG",
     "rarityname": "RareShowcase"
@@ -184,6 +204,7 @@
     "name": "Gandalf the Grey",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Showcase_Ring/card21ltrShowN.avif",
     "game":"MTG",
     "rarityname": "RareShowcase"
@@ -193,6 +214,7 @@
     "name": "Gimli, Mournful Avenger",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Showcase_Ring/card22ltrShowN.avif",
     "game":"MTG",
     "rarityname": "RareShowcase"
@@ -202,6 +224,7 @@
     "name": "Legolas, Counter of Kills",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Showcase_Ring/card23ltrShowN.avif",
     "game":"MTG",
     "rarityname": "UncommonShowcase"
@@ -211,6 +234,7 @@
     "name": "Merry, Esquire of Rohan",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Showcase_Ring/card24ltrShowN.avif",
     "game":"MTG",
     "rarityname": "RareShowcase"
@@ -220,6 +244,7 @@
     "name": "Pippin, Guard of the Citadel",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Showcase_Ring/card25ltrShowN.avif",
     "game":"MTG",
     "rarityname": "RareShowcase"
@@ -229,6 +254,7 @@
     "name": "Samwise Gamgee",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Showcase_Ring/card26ltrShowN.avif",
     "game":"MTG",
     "rarityname": "RareShowcase"
@@ -238,6 +264,7 @@
     "name": "Saruman of Many Colors",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Showcase_Ring/card27ltrShowN.avif",
     "game":"MTG",
     "rarityname": "Mythic RareShowcase"
@@ -247,6 +274,7 @@
     "name": "Sauron, the Dark Lord",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Showcase_Ring/card28ltrShowN.avif",
     "game":"MTG",
     "rarityname": "Mythic RareShowcase"
@@ -256,6 +284,7 @@
     "name": "Smeagol, Helpful Guide",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Showcase_Ring/card29ltrShowN.avif",
     "game":"MTG",
     "rarityname": "RareShowcase"
@@ -265,6 +294,7 @@
     "name": "Tom Bombadil",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Showcase_Ring/card30ltrShowN.avif",
     "game":"MTG",
     "rarityname": "Mythic RareShowcase"

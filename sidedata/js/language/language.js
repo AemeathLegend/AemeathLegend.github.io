@@ -49,6 +49,8 @@ export function initializeLanguage() {
               magicportalpackback: "Magic Portal",
               goddessnyxpackback: "Goddess Nyx",
               packblessingpacksim: "May you have the best of Luck! To an explosive pack...",
+              download_missing_decklist: "Download Missing Cards (Decklist)",
+              download_obtained_decklist: "Download Obtained Cards (Decklist)",
             },
           },
           de: {
@@ -69,6 +71,8 @@ export function initializeLanguage() {
               magicportalpackback: "Magisches Portal",
               goddessnyxpackback: "Göttin Nyx",
               packblessingpacksim: "Ich wünsche dir viel Glück, für einen krassen Booster...",
+              download_missing_decklist: "Fehlende Karten herunterladen (Deckliste)",
+              download_obtained_decklist: "Vorhandene Karten herunterladen (Deckliste)",
             },
           },
         },

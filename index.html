@@ -130,6 +130,15 @@
             <button onclick="saveasfile()" data-i18n="save_json">
                 Save JSON
             </button>
+            <button onclick="downloadCardmarketDecklist('missing')"
+                    data-i18n="download_missing_decklist">
+                Download Missing Cards (Decklist)
+            </button>
+
+            <button onclick="downloadCardmarketDecklist('obtained')"
+                    data-i18n="download_obtained_decklist">
+                Download Obtained Cards (Decklist)
+            </button>
             <input type="file" id="getbutton" onchange="getasfile()" />
             <!-- navigation buttons to subPages -->
             <button id="ZCGPackSimulator" onclick="openpacksimulator()">🌸</button>
@@ -147,6 +156,7 @@
                     <th data-i18n="card_name">Card Name</th>
                     <th data-i18n="amount">Amount</th>
                     <th data-i18n="set">Set</th>
+                    <th></th>
                     <th></th>
                     <th></th>
                 </tr>

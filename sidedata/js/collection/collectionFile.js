@@ -1,7 +1,8 @@
 import {
-  currentSet,
-  setCurrentSet,
-  getcollectionprogress,
+    currentSet,
+    setCurrentSet,
+    getcollectionprogress,
+    getdata
 } from "./collection.js";
 
 /**
@@ -33,7 +34,7 @@ export function saveasfile() {
       window.alert(i18next.t("choose_set"));
       return;
     }
-    const cards = window.getdata ? window.getdata() : [];
+    const cards = getdata();
     const jsonString = JSON.stringify(cards, null, 2);
     const blob = new Blob(
       [jsonString],
@@ -55,6 +56,114 @@ export function saveasfile() {
     console.error(error);
     window.alert("failed to save the collection data as a file for later use");
   }
+}
+
+/**
+ * Exports missing or obtained cards as a Cardmarket-style decklist.
+ *
+ * Format:
+ * Amount    Card Name    Expansion    Version
+ *
+ * Missing cards are exported with an amount of 1.
+ * Obtained cards are exported with their actual collected amount.
+ */
+export function downloadCardmarketDecklist(type)
+{
+    try
+    {
+        const rows = document.querySelectorAll("#mtgcardlist tbody tr");
+        const decklist = [];
+
+        // Header
+        decklist.push("Amount\tCard Name\tExpansion\tVersion");
+
+        rows.forEach(row =>
+        {
+            const cells = row.querySelectorAll("td");
+
+            const cardNumber = cells[0].textContent.trim();
+            const cardName = cells[1].textContent.trim();
+            const ownedAmount = parseInt(cells[2].textContent.trim(), 10);
+            const setName = cells[4].textContent.trim();
+            let exportAmount = 0;
+
+            if(type === "missing")
+            {
+                if(ownedAmount === 0)
+                {
+                    exportAmount = 1;
+                }
+            }
+            else if(type === "obtained")
+            {
+                if(ownedAmount > 0)
+                {
+                    exportAmount = ownedAmount;
+                }
+            }
+
+            if(exportAmount > 0)
+            {
+                const sourceCard = window.currentCardDataByNumber?.[
+                    String(cardNumber).replace(/\s+/g, " ").trim()
+                ];
+
+                // Version is optional. It can be stored as "version"
+                // or "versionname" in the original set JSON.
+                const version = sourceCard?.version
+                    || sourceCard?.versionname
+                    || "";
+
+                decklist.push(
+                    [
+                        exportAmount,
+                        cardName,
+                        version,
+                        setName,
+                    ].join("\t")
+                );
+            }
+        });
+
+        if(decklist.length === 1)
+        {
+            window.alert("There are no cards to export.");
+            return;
+        }
+
+        const content = decklist.join("\n");
+
+        const blob = new Blob(
+            [content],
+            { type: "text/plain;charset=utf-8" }
+        );
+
+        const url = URL.createObjectURL(blob);
+        const output = document.createElement("a");
+
+        const selectedSet = document.getElementById("setsselection").value;
+        const setName = selectedSet.substring(
+            10,
+            selectedSet.length - 5
+        );
+
+        output.href = url;
+
+        output.download = type === "missing"
+            ? setName + "_Missing_Cards.txt"
+            : setName + "_Obtained_Cards.txt";
+
+        document.body.appendChild(output);
+        output.click();
+        document.body.removeChild(output);
+
+        URL.revokeObjectURL(url);
+    }
+    catch(error)
+    {
+        console.error("Failed to export Cardmarket decklist:", error);
+        window.alert("Failed to export the Cardmarket decklist.");
+    }
 }
 
 /**
@@ -114,6 +223,14 @@ export async function getasfile() {
     if (!Array.isArray(daten)) {
       throw new Error("Set JSON is not an array.");
     }
+    // Store the original card data for the Cardmarket decklist export.
+    // This preserves optional version information from the set JSON.
+    window.currentCardDataByNumber = Object.fromEntries(
+        daten.map(card => [
+            String(card.nummer ?? "").replace(/\s+/g, " ").trim(),
+            card
+        ])
+    );
     const table = document.getElementById("mtgcardlist");
     if (!table) {
       throw new Error('Element "#mtgcardlist" was not found.');
@@ -133,7 +250,7 @@ export async function getasfile() {
       const cardid = String(card.nummer ?? "").replace(/\s+/g, " ").trim();
       const cardname = String(card.name ?? "").replace(/\s+/g, " ").trim();
       const setcode = String(card.setcode ?? "").replace(/\s+/g, " ").trim();
-
+      const setname = String(card.setname ?? "").replace(/\s+/g, " ").trim();
       const bildlink = String(card.bildlink ?? "").trim();
       let cardan = Number.parseInt(String(card.anzahl ?? "0").trim(), 10,);
       //checks if the provided card amount of the data is a valid number
@@ -166,6 +283,9 @@ export async function getasfile() {
 
         <td id="mtgtablecell">
           ${escapeHtml(setcode)}
+        </td>
+        <td id="hiddenmtgtablecell">
+          ${escapeHtml(setname)}
         </td>
 
         <td id="mtgtablecell">

@@ -57,7 +57,8 @@ export function getdata() {
         name: tabledatainhalt[1].textContent,
         anzahl: parseInt(tabledatainhalt[2].textContent,),
         setcode: tabledatainhalt[3].textContent,
-        bildlink: tabledatainhalt[6].children[0].children[0].children[0].getAttribute("src"),
+        setname: tabledatainhalt[4].textContent,
+        bildlink: tabledatainhalt[7].children[0].children[0].children[0].getAttribute("src"),
       });
     });
     return jsonStr;
@@ -102,3 +103,5 @@ export function getcollectionprogress() {
     window.alert("failed to calculate the progress of your collection according to the table with your inputs");
   }
 }
+
+window.getdata = getdata;

@@ -4,6 +4,7 @@
     "name": "Lobelia Sackville-Baggins",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Scene/card1ltrS.avif",
     "game":"MTG",
     "rarityname": "RareScene"
@@ -13,6 +14,7 @@
     "name": "Wizard´s Rockets",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Scene/card2ltrS.avif",
     "game":"MTG",
     "rarityname": "CommonScene"
@@ -22,6 +24,7 @@
     "name": "Gandalf, Friend of the Shire",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Scene/card3ltrS.avif",
     "game":"MTG",
     "rarityname": "UncommonScene"
@@ -31,6 +34,7 @@
     "name": "Delighted Halfling",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Scene/card4ltrS.avif",
     "game":"MTG",
     "rarityname": "RareScene"
@@ -40,6 +44,7 @@
     "name": "Bilbo, Retired Burglar",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Scene/card5ltrS.avif",
     "game":"MTG",
     "rarityname": "UncommonScene"
@@ -49,6 +54,7 @@
     "name": "Frodo Baggins",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Scene/card6ltrS.avif",
     "game":"MTG",
     "rarityname": "UncommonScene"
@@ -58,6 +64,7 @@
     "name": "The Balrog, Durin´s Bane",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Scene/card7ltrS.avif",
     "game":"MTG",
     "rarityname": "RareScene"
@@ -67,6 +74,7 @@
     "name": "Flame of Anchor",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Scene/card8ltrS.avif",
     "game":"MTG",
     "rarityname": "RareScene"
@@ -76,6 +84,7 @@
     "name": "Boromir, Warden of the Tower",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Scene/card9ltrS.avif",
     "game":"MTG",
     "rarityname": "RareScene"
@@ -85,6 +94,7 @@
     "name": "Lash of the Balrog",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Scene/card10ltrS.avif",
     "game":"MTG",
     "rarityname": "CommonScene"
@@ -94,6 +104,7 @@
     "name": "Sting, the Glinting Dagger",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Scene/card11ltrS.avif",
     "game":"MTG",
     "rarityname": "RareScene"
@@ -103,6 +114,7 @@
     "name": "Aragorn, Company Leader",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Scene/card12ltrS.avif",
     "game":"MTG",
     "rarityname": "RareScene"
@@ -112,6 +124,7 @@
     "name": "Dunland Crebain",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Scene/card13ltrS.avif",
     "game":"MTG",
     "rarityname": "CommonScene"
@@ -121,6 +134,7 @@
     "name": "Saruman of Many Colors",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Scene/card14ltrS.avif",
     "game":"MTG",
     "rarityname": "Mythic RareScene"
@@ -130,6 +144,7 @@
     "name": "Storm of Saruman",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Scene/card15ltrS.avif",
     "game":"MTG",
     "rarityname": "Mythic RareScene"
@@ -139,6 +154,7 @@
     "name": "Pippin´s Bravery",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Scene/card16ltrS.avif",
     "game":"MTG",
     "rarityname": "CommonScene"
@@ -148,6 +164,7 @@
     "name": "Fangorn, Three Shephard",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Scene/card17ltrS.avif",
     "game":"MTG",
     "rarityname": "RareScene"
@@ -157,6 +174,7 @@
     "name": "Nasty End",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Scene/card18ltrS.avif",
     "game":"MTG",
     "rarityname": "CommonScene"
@@ -166,6 +184,7 @@
     "name": "Foray of Orcs",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Scene/card19ltrS.avif",
     "game":"MTG",
     "rarityname": "UncommonScene"
@@ -175,6 +194,7 @@
     "name": "Last March of the Ents",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Scene/card20ltrS.avif",
     "game":"MTG",
     "rarityname": "Mythic RareScene"
@@ -184,6 +204,7 @@
     "name": "Quickbeam, Upstart Ent",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Scene/card21ltrS.avif",
     "game":"MTG",
     "rarityname": "UncommonScene"
@@ -193,6 +214,7 @@
     "name": "Minas Tirith",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Scene/card22ltrS.avif",
     "game":"MTG",
     "rarityname": "RareScene"
@@ -202,6 +224,7 @@
     "name": "Mirkwood Bats",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Scene/card23ltrS.avif",
     "game":"MTG",
     "rarityname": "CommonScene"
@@ -211,6 +234,7 @@
     "name": "Voracious Fell Beast",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Scene/card24ltrS.avif",
     "game":"MTG",
     "rarityname": "UncommonScene"
@@ -220,6 +244,7 @@
     "name": "Witch-king of Angmar",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Scene/card25ltrS.avif",
     "game":"MTG",
     "rarityname": "Mythic RareScene"
@@ -229,6 +254,7 @@
     "name": "Shadow of the Enemy",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Scene/card26ltrS.avif",
     "game":"MTG",
     "rarityname": "Mythic RareScene"
@@ -238,6 +264,7 @@
     "name": "Barad-dur",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Scene/card27ltrS.avif",
     "game":"MTG",
     "rarityname": "RareScene"
@@ -247,6 +274,7 @@
     "name": "Oliphaunt",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Scene/card28ltrS.avif",
     "game":"MTG",
     "rarityname": "CommonScene"
@@ -256,6 +284,7 @@
     "name": "Rising of the Day",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Scene/card29ltrS.avif",
     "game":"MTG",
     "rarityname": "UncommonScene"
@@ -265,6 +294,7 @@
     "name": "Eomer, Marshal of Rohan",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Scene/card30ltrS.avif",
     "game":"MTG",
     "rarityname": "RareScene"
@@ -274,6 +304,7 @@
     "name": "Gothmog, Morgul Lieutenant",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Scene/card31ltrS.avif",
     "game":"MTG",
     "rarityname": "UncommonScene"
@@ -283,6 +314,7 @@
     "name": "Eowyn, Fearless Knight",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Scene/card32ltrS.avif",
     "game":"MTG",
     "rarityname": "RareScene"
@@ -292,6 +324,7 @@
     "name": "Prince Imrahil the Fair",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Scene/card33ltrS.avif",
     "game":"MTG",
     "rarityname": "UncommonScene"
@@ -301,6 +334,7 @@
     "name": "Knights of Dol Amroth",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Scene/card34ltrS.avif",
     "game":"MTG",
     "rarityname": "CommonScene"
@@ -310,6 +344,7 @@
     "name": "Orcish Bowmasters",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Scene/card35ltrS.avif",
     "game":"MTG",
     "rarityname": "RareScene"
@@ -319,6 +354,7 @@
     "name": "Aragorn, the Uniter",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Scene/card36ltrS.avif",
     "game":"MTG",
     "rarityname": "Mythic RareScene"
@@ -328,6 +364,7 @@
     "name": "Legolas, Master Archer",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Scene/card37ltrS.avif",
     "game":"MTG",
     "rarityname": "RareScene"
@@ -337,6 +374,7 @@
     "name": "Gimli, Mournful Avenger",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Scene/card38ltrS.avif",
     "game":"MTG",
     "rarityname": "RareScene"
@@ -346,6 +384,7 @@
     "name": "Merry, Esquire of Rohan",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Scene/card39ltrS.avif",
     "game":"MTG",
     "rarityname": "RareScene"
@@ -355,6 +394,7 @@
     "name": "Pippin, Guard of the Citadel",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Scene/card40ltrS.avif",
     "game":"MTG",
     "rarityname": "RareScene"
@@ -364,6 +404,7 @@
     "name": "Spiteful Banditry",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Scene/card41ltrS.avif",
     "game":"MTG",
     "rarityname": "Mythic RareScene"
@@ -373,6 +414,7 @@
     "name": "Rosie Cotton of South Lane",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Scene/card42ltrS.avif",
     "game":"MTG",
     "rarityname": "UncommonScene"
@@ -382,6 +424,7 @@
     "name": "Shire Shirriff",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Scene/card43ltrS.avif",
     "game":"MTG",
     "rarityname": "UncommonScene"
@@ -391,6 +434,7 @@
     "name": "Gandalf the White",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Scene/card44ltrS.avif",
     "game":"MTG",
     "rarityname": "Mythic RareScene"
@@ -400,6 +444,7 @@
     "name": "The Grey Havens",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Scene/card45ltrS.avif",
     "game":"MTG",
     "rarityname": "UncommonScene"
@@ -409,6 +454,7 @@
     "name": "Lost Isle Calling",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Scene/card46ltrS.avif",
     "game":"MTG",
     "rarityname": "RareScene"
@@ -418,6 +464,7 @@
     "name": "Many Partings",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Scene/card47ltrS.avif",
     "game":"MTG",
     "rarityname": "CommonScene"
@@ -427,6 +474,7 @@
     "name": "Galadriel of Lothlorien",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Scene/card48ltrS.avif",
     "game":"MTG",
     "rarityname": "RareScene"
@@ -436,6 +484,7 @@
     "name": "Elrond, Master of Healing",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Scene/card49ltrS.avif",
     "game":"MTG",
     "rarityname": "RareScene"
@@ -445,6 +494,7 @@
     "name": "Frodo, Sauron´s Bane",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Scene/card50ltrS.avif",
     "game":"MTG",
     "rarityname": "RareScene"
@@ -454,6 +504,7 @@
     "name": "Samwise the Stouthearted",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Scene/card51ltrS.avif",
     "game":"MTG",
     "rarityname": "UncommonScene"
@@ -463,6 +514,7 @@
     "name": "Gollum, Patient Plotter",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Scene/card52ltrS.avif",
     "game":"MTG",
     "rarityname": "UncommonScene"
@@ -472,6 +524,7 @@
     "name": "The One Ring",
     "anzahl": "0",
     "setcode": "LTR",
+    "setname": "(Der Herr der Ringe: Geschichten aus Mittelerde: Extras)",
     "bildlink":"./sidedata/cardimages/MTG/ltrmtg/Scene/card53ltrS.avif",
     "game":"MTG",
     "rarityname": "Mythic RareScene"
