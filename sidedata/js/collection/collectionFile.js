@@ -71,6 +71,17 @@ export function downloadCardmarketDecklist(type)
 {
     try
     {
+      /**
+       * error cards, that need to be fixed and change version in name to version json field
+       *  
+       * The Battle oof Bywater
+
+          Frodo, Sauro´s Bane
+
+          Mordur Trebuchet
+
+          Tom Bambadil
+       */
         const rows = document.querySelectorAll("#mtgcardlist tbody tr");
         const decklist = [];
 
@@ -112,7 +123,7 @@ export function downloadCardmarketDecklist(type)
                     || "";
 
                 decklist.push(
-                    `${exportAmount} ${cardName} ${version ? ` (v.${version})` : ""} (${setName})`
+                    `${exportAmount} ${cardName}${version ? ` (v.${version})` : ""} (${setName})`
                 );
             }
         });
