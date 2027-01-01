@@ -37,6 +37,7 @@ import {
   loadSet,
   saveasfile,
   getasfile,
+  downloadCardmarketDecklist,
 } from "./collection/collectionFile.js";
 
 import {
@@ -288,3 +289,4 @@ window.changeLanguage = changeLanguage;
 window.updateContent = updateContent;
 window.updateHtmlLang = updateHtmlLang;
 window.updateview = updateview;
+window.downloadCardmarketDecklist = downloadCardmarketDecklist;

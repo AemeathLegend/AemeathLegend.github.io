@@ -74,9 +74,6 @@ export function downloadCardmarketDecklist(type)
         const rows = document.querySelectorAll("#mtgcardlist tbody tr");
         const decklist = [];
 
-        // Header
-        decklist.push("Amount\tCard Name\tExpansion\tVersion");
-
         rows.forEach(row =>
         {
             const cells = row.querySelectorAll("td");
@@ -115,17 +112,12 @@ export function downloadCardmarketDecklist(type)
                     || "";
 
                 decklist.push(
-                    [
-                        exportAmount,
-                        cardName,
-                        version,
-                        setName,
-                    ].join("\t")
+                    `${exportAmount} ${cardName}${version ? ` (v.${version})` : ""} (${setName})`
                 );
             }
         });
 
-        if(decklist.length === 1)
+        if(decklist.length === 0)
         {
             window.alert("There are no cards to export.");
             return;
@@ -141,17 +133,13 @@ export function downloadCardmarketDecklist(type)
         const url = URL.createObjectURL(blob);
         const output = document.createElement("a");
 
-        const selectedSet = document.getElementById("setsselection").value;
-        const setName = selectedSet.substring(
-            10,
-            selectedSet.length - 5
-        );
+        const selectedSet = currentSet;
 
         output.href = url;
 
         output.download = type === "missing"
-            ? setName + "_Missing_Cards.txt"
-            : setName + "_Obtained_Cards.txt";
+            ? currentSet + "_Missing_Cards.txt"
+            : currentSet + "_Obtained_Cards.txt";
 
         document.body.appendChild(output);
         output.click();
