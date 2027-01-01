@@ -112,7 +112,7 @@ export function downloadCardmarketDecklist(type)
                     || "";
 
                 decklist.push(
-                    `${exportAmount} ${cardName}${version ? ` (v.${version})` : ""} (${setName})`
+                    `${exportAmount} ${cardName} ${version ? ` (v.${version})` : ""} (${setName})`
                 );
             }
         });
